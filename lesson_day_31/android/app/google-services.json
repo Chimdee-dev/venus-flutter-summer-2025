@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "243745230214",
+    "project_id": "login-fceeb",
+    "storage_bucket": "login-fceeb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243745230214:android:944e819348469a8c023007",
+        "android_client_info": {
+          "package_name": "com.example.lesson_day_31"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDw0tho4YG3yzcFE8xhtCt6kBpz8KA8nQ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
